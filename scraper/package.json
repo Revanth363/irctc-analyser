@@ -1,0 +1,11 @@
+{
+  "name": "irctc-analyser-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "poc": "node poc-12656.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}

@@ -1,0 +1,7339 @@
+{
+  "schedule": {
+    "trainNumber": "12656",
+    "trainName": "NAVJEEVAN SF EXP",
+    "stationFrom": "MAS",
+    "stationTo": "ADI",
+    "trainOwner": "0",
+    "trainRunsOnMon": "Y",
+    "trainRunsOnTue": "Y",
+    "trainRunsOnWed": "Y",
+    "trainRunsOnThu": "Y",
+    "trainRunsOnFri": "Y",
+    "trainRunsOnSat": "Y",
+    "trainRunsOnSun": "Y",
+    "serverId": "DM3MS11",
+    "timeStamp": "2026-12-03T10:34:09.584",
+    "duration": "0",
+    "stationList": [
+      {
+        "stationCode": "MAS",
+        "stationName": "MGR CHENNAI CTL",
+        "arrivalTime": "--",
+        "departureTime": "10:10",
+        "routeNumber": "1",
+        "haltTime": "--",
+        "distance": "0",
+        "dayCount": "1",
+        "stnSerialNumber": "1",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "SPE",
+        "stationName": "SULLURUPETA",
+        "arrivalTime": "11:23",
+        "departureTime": "11:25",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "83",
+        "dayCount": "1",
+        "stnSerialNumber": "2",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "GDR",
+        "stationName": "GUDUR JN",
+        "arrivalTime": "12:03",
+        "departureTime": "12:05",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "138",
+        "dayCount": "1",
+        "stnSerialNumber": "3",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "NLR",
+        "stationName": "NELLORE",
+        "arrivalTime": "12:28",
+        "departureTime": "12:30",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "176",
+        "dayCount": "1",
+        "stnSerialNumber": "4",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "KVZ",
+        "stationName": "KAVALI",
+        "arrivalTime": "13:08",
+        "departureTime": "13:10",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "227",
+        "dayCount": "1",
+        "stnSerialNumber": "5",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "OGL",
+        "stationName": "ONGOLE",
+        "arrivalTime": "14:03",
+        "departureTime": "14:05",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "292",
+        "dayCount": "1",
+        "stnSerialNumber": "6",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "CLX",
+        "stationName": "CHIRALA",
+        "arrivalTime": "14:48",
+        "departureTime": "14:50",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "342",
+        "dayCount": "1",
+        "stnSerialNumber": "7",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "BPP",
+        "stationName": "BAPATLA",
+        "arrivalTime": "14:58",
+        "departureTime": "15:00",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "357",
+        "dayCount": "1",
+        "stnSerialNumber": "8",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "TEL",
+        "stationName": "TENALI JN",
+        "arrivalTime": "15:38",
+        "departureTime": "15:40",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "399",
+        "dayCount": "1",
+        "stnSerialNumber": "9",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "BZA",
+        "stationName": "VIJAYAWADA JN",
+        "arrivalTime": "16:25",
+        "departureTime": "16:35",
+        "routeNumber": "1",
+        "haltTime": "10:00",
+        "distance": "431",
+        "dayCount": "1",
+        "stnSerialNumber": "10",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "KMT",
+        "stationName": "KHAMMAM",
+        "arrivalTime": "17:55",
+        "departureTime": "17:56",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "530",
+        "dayCount": "1",
+        "stnSerialNumber": "11",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "MABD",
+        "stationName": "MAHBUBABAD",
+        "arrivalTime": "18:41",
+        "departureTime": "18:42",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "577",
+        "dayCount": "1",
+        "stnSerialNumber": "12",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "WL",
+        "stationName": "WARANGAL",
+        "arrivalTime": "19:40",
+        "departureTime": "19:45",
+        "routeNumber": "1",
+        "haltTime": "05:00",
+        "distance": "638",
+        "dayCount": "1",
+        "stnSerialNumber": "14",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "PDPL",
+        "stationName": "PEDDAPALLI JN",
+        "arrivalTime": "20:59",
+        "departureTime": "21:00",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "721",
+        "dayCount": "1",
+        "stnSerialNumber": "15",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "MCI",
+        "stationName": "MANCHIRYAL",
+        "arrivalTime": "21:39",
+        "departureTime": "21:40",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "752",
+        "dayCount": "1",
+        "stnSerialNumber": "16",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "SKZR",
+        "stationName": "SIRPUR KAGAZNGR",
+        "arrivalTime": "22:39",
+        "departureTime": "22:40",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "810",
+        "dayCount": "1",
+        "stnSerialNumber": "17",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "BPQ",
+        "stationName": "BALHARSHAH",
+        "arrivalTime": "00:05",
+        "departureTime": "00:10",
+        "routeNumber": "1",
+        "haltTime": "05:00",
+        "distance": "880",
+        "dayCount": "2",
+        "stnSerialNumber": "18",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "CD",
+        "stationName": "CHANDRAPUR",
+        "arrivalTime": "00:25",
+        "departureTime": "00:27",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "894",
+        "dayCount": "2",
+        "stnSerialNumber": "19",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "WRR",
+        "stationName": "WARORA",
+        "arrivalTime": "01:04",
+        "departureTime": "01:05",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "940",
+        "dayCount": "2",
+        "stnSerialNumber": "20",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "HGT",
+        "stationName": "HINGANGHAT",
+        "arrivalTime": "01:30",
+        "departureTime": "01:31",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "978",
+        "dayCount": "2",
+        "stnSerialNumber": "21",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "WR",
+        "stationName": "WARDHA JN",
+        "arrivalTime": "02:03",
+        "departureTime": "02:05",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1013",
+        "dayCount": "2",
+        "stnSerialNumber": "22",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "PLO",
+        "stationName": "PULGAON JN",
+        "arrivalTime": "02:28",
+        "departureTime": "02:29",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "1042",
+        "dayCount": "2",
+        "stnSerialNumber": "23",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "DMN",
+        "stationName": "DHAMANGAON",
+        "arrivalTime": "02:42",
+        "departureTime": "02:44",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1062",
+        "dayCount": "2",
+        "stnSerialNumber": "24",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "BD",
+        "stationName": "BADNERA JN",
+        "arrivalTime": "04:15",
+        "departureTime": "04:20",
+        "routeNumber": "1",
+        "haltTime": "05:00",
+        "distance": "1108",
+        "dayCount": "2",
+        "stnSerialNumber": "25",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "MZR",
+        "stationName": "MURTAJAPUR",
+        "arrivalTime": "04:48",
+        "departureTime": "04:50",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1149",
+        "dayCount": "2",
+        "stnSerialNumber": "26",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "AK",
+        "stationName": "AKOLA JN",
+        "arrivalTime": "05:20",
+        "departureTime": "05:25",
+        "routeNumber": "1",
+        "haltTime": "05:00",
+        "distance": "1187",
+        "dayCount": "2",
+        "stnSerialNumber": "27",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "SEG",
+        "stationName": "SHEGAON",
+        "arrivalTime": "05:50",
+        "departureTime": "05:52",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1224",
+        "dayCount": "2",
+        "stnSerialNumber": "28",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "NN",
+        "stationName": "NANDURA",
+        "arrivalTime": "06:10",
+        "departureTime": "06:11",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "1248",
+        "dayCount": "2",
+        "stnSerialNumber": "29",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "MKU",
+        "stationName": "MALKAPUR",
+        "arrivalTime": "06:33",
+        "departureTime": "06:35",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1276",
+        "dayCount": "2",
+        "stnSerialNumber": "30",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "BSL",
+        "stationName": "BHUSAVAL JN",
+        "arrivalTime": "07:45",
+        "departureTime": "07:50",
+        "routeNumber": "1",
+        "haltTime": "05:00",
+        "distance": "1326",
+        "dayCount": "2",
+        "stnSerialNumber": "31",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "JL",
+        "stationName": "JALGAON JN",
+        "arrivalTime": "08:22",
+        "departureTime": "08:25",
+        "routeNumber": "1",
+        "haltTime": "03:00",
+        "distance": "1351",
+        "dayCount": "2",
+        "stnSerialNumber": "32",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "DXG",
+        "stationName": "DHARANGAON",
+        "arrivalTime": "09:03",
+        "departureTime": "09:05",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1381",
+        "dayCount": "2",
+        "stnSerialNumber": "33",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "AN",
+        "stationName": "AMALNER",
+        "arrivalTime": "09:18",
+        "departureTime": "09:20",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1406",
+        "dayCount": "2",
+        "stnSerialNumber": "34",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "SNK",
+        "stationName": "SINDKHEDA",
+        "arrivalTime": "09:58",
+        "departureTime": "10:00",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1447",
+        "dayCount": "2",
+        "stnSerialNumber": "35",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "DDE",
+        "stationName": "DONDAICHA",
+        "arrivalTime": "10:13",
+        "departureTime": "10:15",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1467",
+        "dayCount": "2",
+        "stnSerialNumber": "36",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "NDB",
+        "stationName": "NANDURBAR",
+        "arrivalTime": "10:55",
+        "departureTime": "11:00",
+        "routeNumber": "1",
+        "haltTime": "05:00",
+        "distance": "1501",
+        "dayCount": "2",
+        "stnSerialNumber": "37",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "VYA",
+        "stationName": "VYARA",
+        "arrivalTime": "12:14",
+        "departureTime": "12:15",
+        "routeNumber": "1",
+        "haltTime": "01:00",
+        "distance": "1601",
+        "dayCount": "2",
+        "stnSerialNumber": "38",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "UDN",
+        "stationName": "UDHNA JN",
+        "arrivalTime": "13:13",
+        "departureTime": "13:15",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1657",
+        "dayCount": "2",
+        "stnSerialNumber": "39",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "ST",
+        "stationName": "SURAT",
+        "arrivalTime": "13:37",
+        "departureTime": "13:42",
+        "routeNumber": "1",
+        "haltTime": "05:00",
+        "distance": "1661",
+        "dayCount": "2",
+        "stnSerialNumber": "40",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "AKV",
+        "stationName": "ANKLESHWAR JN",
+        "arrivalTime": "14:13",
+        "departureTime": "14:15",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1711",
+        "dayCount": "2",
+        "stnSerialNumber": "41",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "BRC",
+        "stationName": "VADODARA JN",
+        "arrivalTime": "15:27",
+        "departureTime": "15:32",
+        "routeNumber": "1",
+        "haltTime": "05:00",
+        "distance": "1790",
+        "dayCount": "2",
+        "stnSerialNumber": "42",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "ANND",
+        "stationName": "ANAND JN",
+        "arrivalTime": "16:30",
+        "departureTime": "16:32",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1826",
+        "dayCount": "2",
+        "stnSerialNumber": "43",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "ND",
+        "stationName": "NADIAD JN",
+        "arrivalTime": "16:48",
+        "departureTime": "16:50",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1844",
+        "dayCount": "2",
+        "stnSerialNumber": "44",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "MAN",
+        "stationName": "MANINAGAR",
+        "arrivalTime": "17:32",
+        "departureTime": "17:34",
+        "routeNumber": "1",
+        "haltTime": "02:00",
+        "distance": "1887",
+        "dayCount": "2",
+        "stnSerialNumber": "45",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      },
+      {
+        "stationCode": "ADI",
+        "stationName": "AHMEDABAD JN",
+        "arrivalTime": "18:00",
+        "departureTime": "--",
+        "routeNumber": "1",
+        "haltTime": "--",
+        "distance": "1890",
+        "dayCount": "2",
+        "stnSerialNumber": "46",
+        "boardingDisabled": "false",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  "trainComposition": {
+    "cdd": [
+      {
+        "coachName": "A1",
+        "classCode": "2A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "A2",
+        "classCode": "2A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "B1",
+        "classCode": "3A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "B2",
+        "classCode": "3A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "B3",
+        "classCode": "3A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "B4",
+        "classCode": "3A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "B5",
+        "classCode": "3A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "B6",
+        "classCode": "3A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "B7",
+        "classCode": "3A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "H1",
+        "classCode": "1A",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "S1",
+        "classCode": "SL",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "S2",
+        "classCode": "SL",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "S3",
+        "classCode": "SL",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "S4",
+        "classCode": "SL",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      },
+      {
+        "coachName": "S5",
+        "classCode": "SL",
+        "positionFromEngine": 0,
+        "vacantBerths": 0
+      }
+    ],
+    "trainNo": "12656",
+    "trainName": "NAVJEEVAN SF EX",
+    "from": "MAS",
+    "to": "ADI",
+    "trainStartDate": "2026-12-03",
+    "remoteLocationChartDate": "2026-12-03",
+    "remote": "MAS",
+    "nextRemote": "BZA",
+    "avlRemoteForBooking": "BZA",
+    "destinationStation": "ADI",
+    "chartOneDate": "2026-12-02 20:41:03",
+    "chartTwoDate": "2026-12-03 09:55:05",
+    "error": null,
+    "chartStatusResponseDto": {
+      "chartOneFlag": 4,
+      "chartTwoFlag": 1,
+      "remoteStationCode": "MAS",
+      "trainStartDate": "2026-12-03",
+      "messageType": "S",
+      "chartStatus": "S",
+      "messageIndex": 1
+    }
+  },
+  "vacantBerth": {
+    "vbd": [
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 17,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 19,
+        "from": "KMT",
+        "to": "WL",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 1,
+        "from": "NLR",
+        "to": "BPP",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 3,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 2,
+        "from": "KMT",
+        "to": "WL",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 3,
+        "from": "AK",
+        "to": "JL",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 1,
+        "from": "UDN",
+        "to": "ST",
+        "splitNo": 6
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 4,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "P",
+        "berthNumber": 24,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 5,
+        "from": "DDE",
+        "to": "AKV",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "BSL",
+        "to": "JL",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 10,
+        "from": "WL",
+        "to": "CD",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 11,
+        "from": "WL",
+        "to": "BPQ",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "R",
+        "berthNumber": 31,
+        "from": "PDPL",
+        "to": "MCI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 14,
+        "from": "MAS",
+        "to": "KVZ",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 13,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 14,
+        "from": "WL",
+        "to": "MCI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "2",
+        "berthCode": "R",
+        "berthNumber": 15,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 17,
+        "from": "BSL",
+        "to": "JL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "2",
+        "berthCode": "P",
+        "berthNumber": 16,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 20,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 21,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 2,
+        "from": "MAS",
+        "to": "OGL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 42,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 4,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 5,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 2,
+        "from": "UDN",
+        "to": "ST",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 5,
+        "from": "BSL",
+        "to": "JL",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "L",
+        "berthNumber": 25,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "M",
+        "berthNumber": 26,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 27,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "R",
+        "berthNumber": 31,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "P",
+        "berthNumber": 32,
+        "from": "MAS",
+        "to": "OGL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "NN",
+        "to": "AN",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 54,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "2",
+        "berthCode": "R",
+        "berthNumber": 15,
+        "from": "MAS",
+        "to": "OGL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 54,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "2",
+        "berthCode": "P",
+        "berthNumber": 16,
+        "from": "BPP",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 18,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "5",
+        "berthCode": "R",
+        "berthNumber": 39,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 59,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "5",
+        "berthCode": "P",
+        "berthNumber": 40,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 22,
+        "from": "MAS",
+        "to": "OGL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 19,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 22,
+        "from": "AKV",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "R",
+        "berthNumber": 23,
+        "from": "KMT",
+        "to": "WL",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "M",
+        "berthNumber": 26,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 27,
+        "from": "OGL",
+        "to": "KMT",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "M",
+        "berthNumber": 29,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 30,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "WL",
+        "to": "CD",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 50,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 51,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "P",
+        "berthNumber": 72,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "R",
+        "berthNumber": 31,
+        "from": "VYA",
+        "to": "ST",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "P",
+        "berthNumber": 56,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "JL",
+        "to": "AN",
+        "splitNo": 6
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "P",
+        "berthNumber": 56,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 8
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 42,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 60,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 62,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 59,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "R",
+        "berthNumber": 23,
+        "from": "OGL",
+        "to": "BPP",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 17,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "P",
+        "berthNumber": 24,
+        "from": "KMT",
+        "to": "WL",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "6",
+        "berthCode": "R",
+        "berthNumber": 47,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "L",
+        "berthNumber": 28,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "6",
+        "berthCode": "P",
+        "berthNumber": 48,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "P",
+        "berthNumber": 72,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "BZA",
+        "to": "KMT",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "1",
+        "berthCode": "R",
+        "berthNumber": 7,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 7
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "1",
+        "berthCode": "R",
+        "berthNumber": 7,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "R",
+        "berthNumber": 55,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 57,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 58,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "1",
+        "berthCode": "R",
+        "berthNumber": 7,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 21,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 20,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "5",
+        "berthCode": "L",
+        "berthNumber": 33,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "3",
+        "berthCode": "P",
+        "berthNumber": 24,
+        "from": "MAS",
+        "to": "BPP",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 38,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "4",
+        "berthCode": "L",
+        "berthNumber": 25,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "2",
+        "berthCode": "P",
+        "berthNumber": 16,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 46,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 13,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "AKV",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 11,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 9,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "MCI",
+        "to": "DMN",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 27,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "4",
+        "berthCode": "M",
+        "berthNumber": 26,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "4",
+        "berthCode": "L",
+        "berthNumber": 25,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 43,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 62,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 60,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 62,
+        "from": "PDPL",
+        "to": "MCI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "P",
+        "berthNumber": 56,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 45,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "5",
+        "berthCode": "L",
+        "berthNumber": 36,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "6",
+        "berthCode": "P",
+        "berthNumber": 48,
+        "from": "MAS",
+        "to": "SPE",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 14,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "5",
+        "berthCode": "L",
+        "berthNumber": 33,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 12,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 51,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 10,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "4",
+        "berthCode": "M",
+        "berthNumber": 29,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 53,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 46,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 45,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 62,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 10,
+        "from": "MAS",
+        "to": "TEL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 11,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 12,
+        "from": "MAS",
+        "to": "TEL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 14,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 18,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 57,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 46,
+        "from": "MAS",
+        "to": "SPE",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 54,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "P",
+        "berthNumber": 72,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 51,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 50,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 30,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "7",
+        "berthCode": "R",
+        "berthNumber": 55,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "8",
+        "berthCode": "P",
+        "berthNumber": 64,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "MAS",
+        "to": "CD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "8",
+        "berthCode": "P",
+        "berthNumber": 64,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 30,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 50,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 30,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "P",
+        "berthNumber": 56,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 58,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "2",
+        "berthCode": "R",
+        "berthNumber": 15,
+        "from": "MAS",
+        "to": "CD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "R",
+        "berthNumber": 55,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "AKV",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "5",
+        "berthCode": "R",
+        "berthNumber": 39,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 53,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "R",
+        "berthNumber": 71,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "3",
+        "berthCode": "P",
+        "berthNumber": 24,
+        "from": "MAS",
+        "to": "CLX",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "MAS",
+        "to": "KMT",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 51,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 11,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "5",
+        "berthCode": "M",
+        "berthNumber": 34,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 54,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "5",
+        "berthCode": "M",
+        "berthNumber": 37,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "P",
+        "berthNumber": 56,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "AKV",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 59,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "R",
+        "berthNumber": 71,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "P",
+        "berthNumber": 72,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 22,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 50,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 5,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "4",
+        "berthCode": "L",
+        "berthNumber": 28,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "3",
+        "berthCode": "P",
+        "berthNumber": 24,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "1",
+        "berthCode": "R",
+        "berthNumber": 7,
+        "from": "MAS",
+        "to": "MABD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "NN",
+        "to": "JL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "MAS",
+        "to": "CLX",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 12,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 53,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "7",
+        "berthCode": "R",
+        "berthNumber": 55,
+        "from": "MAS",
+        "to": "KMT",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "5",
+        "berthCode": "L",
+        "berthNumber": 36,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "2",
+        "berthCode": "R",
+        "berthNumber": 15,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B1",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 2,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 60,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 61,
+        "from": "MAS",
+        "to": "TEL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 42,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "MCI",
+        "to": "CD",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 27,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "NN",
+        "to": "JL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 46,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 11,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 11,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 14,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 13,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 13,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 17,
+        "from": "MAS",
+        "to": "KMT",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 18,
+        "from": "MAS",
+        "to": "KMT",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 17,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "2",
+        "berthCode": "P",
+        "berthNumber": 16,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "5",
+        "berthCode": "M",
+        "berthNumber": 34,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 20,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 3,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 2,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 62,
+        "from": "MAS",
+        "to": "TEL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "AKV",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "MAS",
+        "to": "BPP",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "6",
+        "berthCode": "R",
+        "berthNumber": 47,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "4",
+        "berthCode": "R",
+        "berthNumber": 31,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 30,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 13,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "4",
+        "berthCode": "P",
+        "berthNumber": 32,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "AKV",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "4",
+        "berthCode": "R",
+        "berthNumber": 31,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "5",
+        "berthCode": "M",
+        "berthNumber": 37,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 38,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 19,
+        "from": "MAS",
+        "to": "KMT",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "5",
+        "berthCode": "M",
+        "berthNumber": 37,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 35,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 22,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 21,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 22,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 3,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 43,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 45,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 27,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "8",
+        "berthCode": "P",
+        "berthNumber": 64,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 51,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "4",
+        "berthCode": "P",
+        "berthNumber": 32,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 51,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 54,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 53,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "4",
+        "berthCode": "P",
+        "berthNumber": 32,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 9,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "P",
+        "berthNumber": 56,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "5",
+        "berthCode": "M",
+        "berthNumber": 37,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "7",
+        "berthCode": "R",
+        "berthNumber": 55,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B2",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 53,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "5",
+        "berthCode": "P",
+        "berthNumber": 40,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 41,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 44,
+        "from": "MAS",
+        "to": "CD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 5,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 6,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 1,
+        "from": "AK",
+        "to": "JL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "8",
+        "berthCode": "P",
+        "berthNumber": 64,
+        "from": "MKU",
+        "to": "JL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "4",
+        "berthCode": "M",
+        "berthNumber": 29,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "AKV",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "BD",
+        "to": "JL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "P",
+        "berthNumber": 72,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 54,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 53,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 10,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 11,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 58,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 57,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 38,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 42,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 43,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 3,
+        "from": "VYA",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 45,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 44,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 20,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 6,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 18,
+        "from": "MAS",
+        "to": "BPP",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 50,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 53,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 13,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 44,
+        "from": "PLO",
+        "to": "DMN",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 46,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "4",
+        "berthCode": "R",
+        "berthNumber": 31,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 9,
+        "from": "AN",
+        "to": "SNK",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 18,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B3",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 58,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 62,
+        "from": "MAS",
+        "to": "TEL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 4,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 21,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "8",
+        "berthCode": "P",
+        "berthNumber": 64,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 46,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 21,
+        "from": "KMT",
+        "to": "CD",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 30,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "L",
+        "berthNumber": 36,
+        "from": "BZA",
+        "to": "HGT",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "R",
+        "berthNumber": 15,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 35,
+        "from": "MAS",
+        "to": "KVZ",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 22,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 3,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "P",
+        "berthNumber": 48,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 10,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 20,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 19,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 6,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 5,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "P",
+        "berthNumber": 24,
+        "from": "NLR",
+        "to": "OGL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 42,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "P",
+        "berthNumber": 48,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 18,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "P",
+        "berthNumber": 48,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 38,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "R",
+        "berthNumber": 71,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "L",
+        "berthNumber": 36,
+        "from": "MAS",
+        "to": "CLX",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 53,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "P",
+        "berthNumber": 24,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "R",
+        "berthNumber": 23,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "P",
+        "berthNumber": 72,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 50,
+        "from": "KMT",
+        "to": "WL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 30,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 38,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 21,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "R",
+        "berthNumber": 7,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "4",
+        "berthCode": "M",
+        "berthNumber": 26,
+        "from": "MAS",
+        "to": "MABD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "4",
+        "berthCode": "L",
+        "berthNumber": 25,
+        "from": "MAS",
+        "to": "MABD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 1,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 2,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 60,
+        "from": "DMN",
+        "to": "BD",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 19,
+        "from": "KMT",
+        "to": "DMN",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "BD",
+        "to": "BSL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 58,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "P",
+        "berthNumber": 72,
+        "from": "MAS",
+        "to": "BPP",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 54,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 4,
+        "from": "MAS",
+        "to": "SPE",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "8",
+        "berthCode": "P",
+        "berthNumber": 64,
+        "from": "MAS",
+        "to": "AK",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 6,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 51,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "5",
+        "berthCode": "P",
+        "berthNumber": 40,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 41,
+        "from": "MAS",
+        "to": "CD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "P",
+        "berthNumber": 24,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 44,
+        "from": "BD",
+        "to": "JL",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 43,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 4,
+        "from": "MAS",
+        "to": "SPE",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 3,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 57,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "R",
+        "berthNumber": 39,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "L",
+        "berthNumber": 36,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 50,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "1",
+        "berthCode": "L",
+        "berthNumber": 1,
+        "from": "MAS",
+        "to": "SPE",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "2",
+        "berthCode": "P",
+        "berthNumber": 16,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "7",
+        "berthCode": "P",
+        "berthNumber": 56,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 5,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "6",
+        "berthCode": "R",
+        "berthNumber": 47,
+        "from": "MAS",
+        "to": "OGL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "TEL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 59,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 61,
+        "from": "MAS",
+        "to": "TEL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "4",
+        "berthCode": "L",
+        "berthNumber": 25,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 45,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "R",
+        "berthNumber": 23,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 19,
+        "from": "DDE",
+        "to": "NDB",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 11,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 59,
+        "from": "DMN",
+        "to": "BD",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "P",
+        "berthNumber": 40,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B4",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "5",
+        "berthCode": "P",
+        "berthNumber": 40,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 17,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 62,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 44,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "R",
+        "berthNumber": 71,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "R",
+        "berthNumber": 7,
+        "from": "VYA",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "4",
+        "berthCode": "M",
+        "berthNumber": 26,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "M",
+        "berthNumber": 45,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 12,
+        "from": "AK",
+        "to": "BSL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 13,
+        "from": "AK",
+        "to": "BSL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 44,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 22,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 51,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 10,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 58,
+        "from": "KMT",
+        "to": "BD",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 17,
+        "from": "AKV",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 35,
+        "from": "WL",
+        "to": "HGT",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "1",
+        "berthCode": "U",
+        "berthNumber": 6,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "MAS",
+        "to": "CD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "1",
+        "berthCode": "M",
+        "berthNumber": 2,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 27,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 18,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "1",
+        "berthCode": "P",
+        "berthNumber": 8,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 27,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 46,
+        "from": "WL",
+        "to": "WR",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "4",
+        "berthCode": "P",
+        "berthNumber": 32,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "8",
+        "berthCode": "P",
+        "berthNumber": 64,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 41,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 30,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 60,
+        "from": "MAS",
+        "to": "KVZ",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 35,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "4",
+        "berthCode": "U",
+        "berthNumber": 27,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "M",
+        "berthNumber": 37,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "P",
+        "berthNumber": 24,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 22,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 46,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 44,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 5
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "R",
+        "berthNumber": 47,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 4
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 35,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 14,
+        "from": "AK",
+        "to": "BSL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "U",
+        "berthNumber": 43,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 50,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 38,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "5",
+        "berthCode": "R",
+        "berthNumber": 39,
+        "from": "MAS",
+        "to": "KMT",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 57,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "8",
+        "berthCode": "P",
+        "berthNumber": 64,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 41,
+        "from": "ST",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 20,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "6",
+        "berthCode": "P",
+        "berthNumber": 48,
+        "from": "WL",
+        "to": "WR",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "9",
+        "berthCode": "P",
+        "berthNumber": 72,
+        "from": "BPP",
+        "to": "TEL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 14,
+        "from": "MAS",
+        "to": "KMT",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "2",
+        "berthCode": "R",
+        "berthNumber": 15,
+        "from": "TEL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "5",
+        "berthCode": "R",
+        "berthNumber": 39,
+        "from": "MAS",
+        "to": "OGL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 57,
+        "from": "KMT",
+        "to": "BD",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "MAS",
+        "to": "CD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "6",
+        "berthCode": "L",
+        "berthNumber": 41,
+        "from": "PLO",
+        "to": "DMN",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 66,
+        "from": "MAS",
+        "to": "CD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 62,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 21,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "2",
+        "berthCode": "U",
+        "berthNumber": 11,
+        "from": "AK",
+        "to": "BSL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "2",
+        "berthCode": "R",
+        "berthNumber": 15,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "5",
+        "berthCode": "M",
+        "berthNumber": 34,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "2",
+        "berthCode": "P",
+        "berthNumber": 16,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 59,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 59,
+        "from": "MAS",
+        "to": "KVZ",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 61,
+        "from": "OGL",
+        "to": "BZA",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "5",
+        "berthCode": "R",
+        "berthNumber": 39,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 10,
+        "from": "AK",
+        "to": "BSL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "MAS",
+        "to": "WRR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "2",
+        "berthCode": "P",
+        "berthNumber": 16,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "7",
+        "berthCode": "M",
+        "berthNumber": 53,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 12,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 9,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "8",
+        "berthCode": "L",
+        "berthNumber": 60,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "1",
+        "berthCode": "R",
+        "berthNumber": 7,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "5",
+        "berthCode": "P",
+        "berthNumber": 40,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B5",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 70,
+        "from": "BPP",
+        "to": "TEL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "9",
+        "berthCode": "R",
+        "berthNumber": 71,
+        "from": "BPP",
+        "to": "TEL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "5",
+        "berthCode": "L",
+        "berthNumber": 36,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 54,
+        "from": "MAS",
+        "to": "GDR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "2",
+        "berthCode": "M",
+        "berthNumber": 13,
+        "from": "MAS",
+        "to": "KMT",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "4",
+        "berthCode": "M",
+        "berthNumber": 29,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 49,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "6",
+        "berthCode": "R",
+        "berthNumber": 47,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "8",
+        "berthCode": "M",
+        "berthNumber": 61,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B6",
+        "cabinCoupeNo": "2",
+        "berthCode": "L",
+        "berthNumber": 9,
+        "from": "AK",
+        "to": "BSL",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "2",
+        "berthCode": "P",
+        "berthNumber": 16,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "5",
+        "berthCode": "M",
+        "berthNumber": 37,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "7",
+        "berthCode": "U",
+        "berthNumber": 54,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "5",
+        "berthCode": "L",
+        "berthNumber": 33,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 68,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "L",
+        "berthNumber": 65,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 3
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "U",
+        "berthNumber": 19,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "L",
+        "berthNumber": 17,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "7",
+        "berthCode": "P",
+        "berthNumber": 56,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "7",
+        "berthCode": "L",
+        "berthNumber": 52,
+        "from": "BRC",
+        "to": "ADI",
+        "splitNo": 2
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "M",
+        "berthNumber": 69,
+        "from": "MAS",
+        "to": "CD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "9",
+        "berthCode": "U",
+        "berthNumber": 67,
+        "from": "MAS",
+        "to": "CD",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "5",
+        "berthCode": "R",
+        "berthNumber": 39,
+        "from": "MAS",
+        "to": "OGL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "3",
+        "berthCode": "M",
+        "berthNumber": 18,
+        "from": "MAS",
+        "to": "BZA",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "8",
+        "berthCode": "U",
+        "berthNumber": 59,
+        "from": "MAS",
+        "to": "WL",
+        "splitNo": 1
+      },
+      {
+        "coachName": "B7",
+        "cabinCoupeNo": "5",
+        "berthCode": "U",
+        "berthNumber": 38,
+        "from": "MAS",
+        "to": "NLR",
+        "splitNo": 1
+      }
+    ]
+  },
+  "coachComposition": {
+    "B1": {
+      "bdd": [
+        {
+          "cabinCoupeNameNo": "1",
+          "berthCode": "L",
+          "berthNo": 1,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "NLR",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "NLR",
+              "to": "BPP",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "BPP",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "BZA",
+              "to": "WL",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 5,
+              "from": "WL",
+              "to": "UDN",
+              "quota": "HP",
+              "occupancy": true
+            },
+            {
+              "splitNo": 6,
+              "from": "UDN",
+              "to": "ST",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 7,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "1",
+          "berthCode": "M",
+          "berthNo": 2,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "OGL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "OGL",
+              "to": "KMT",
+              "quota": "HP",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "KMT",
+              "to": "WL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "WL",
+              "to": "UDN",
+              "quota": "HP",
+              "occupancy": true
+            },
+            {
+              "splitNo": 5,
+              "from": "UDN",
+              "to": "ST",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 6,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "1",
+          "berthCode": "U",
+          "berthNo": 3,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "NLR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "NLR",
+              "to": "AK",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "AK",
+              "to": "JL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "JL",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "1",
+          "berthCode": "L",
+          "berthNo": 4,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "GDR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "GDR",
+              "to": "BSL",
+              "quota": "HP",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BSL",
+              "to": "BRC",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "1",
+          "berthCode": "M",
+          "berthNo": 5,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "GDR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "GDR",
+              "to": "BSL",
+              "quota": "HP",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BSL",
+              "to": "JL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "JL",
+              "to": "DDE",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 5,
+              "from": "DDE",
+              "to": "AKV",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 6,
+              "from": "AKV",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "1",
+          "berthCode": "U",
+          "berthNo": 6,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "1",
+          "berthCode": "R",
+          "berthNo": 7,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "TTE",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "1",
+          "berthCode": "P",
+          "berthNo": 8,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "MZR",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "MZR",
+              "to": "BSL",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BSL",
+              "to": "JL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "JL",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "2",
+          "berthCode": "L",
+          "berthNo": 9,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "2",
+          "berthCode": "M",
+          "berthNo": 10,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "WL",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "WL",
+              "to": "CD",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "CD",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "2",
+          "berthCode": "U",
+          "berthNo": 11,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "WL",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "WL",
+              "to": "BPQ",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "BPQ",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "2",
+          "berthCode": "L",
+          "berthNo": 12,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "2",
+          "berthCode": "M",
+          "berthNo": 13,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "CLX",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "CLX",
+              "to": "BRC",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "2",
+          "berthCode": "U",
+          "berthNo": 14,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "KVZ",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "KVZ",
+              "to": "WL",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "WL",
+              "to": "MCI",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "MCI",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "2",
+          "berthCode": "R",
+          "berthNo": 15,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "OGL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "OGL",
+              "to": "BRC",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "2",
+          "berthCode": "P",
+          "berthNo": 16,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BPP",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BPP",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "BZA",
+              "to": "BRC",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "3",
+          "berthCode": "L",
+          "berthNo": 17,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BSL",
+              "quota": "HO",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BSL",
+              "to": "JL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "JL",
+              "to": "BRC",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "3",
+          "berthCode": "M",
+          "berthNo": 18,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "3",
+          "berthCode": "U",
+          "berthNo": 19,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BPP",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BPP",
+              "to": "KMT",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "KMT",
+              "to": "WL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "WL",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "3",
+          "berthCode": "L",
+          "berthNo": 20,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "3",
+          "berthCode": "M",
+          "berthNo": 21,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "3",
+          "berthCode": "U",
+          "berthNo": 22,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "OGL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "OGL",
+              "to": "AKV",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "AKV",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "3",
+          "berthCode": "R",
+          "berthNo": 23,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "OGL",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "OGL",
+              "to": "BPP",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "BPP",
+              "to": "KMT",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "KMT",
+              "to": "WL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 5,
+              "from": "WL",
+              "to": "ST",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 6,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "3",
+          "berthCode": "P",
+          "berthNo": 24,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BPP",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BPP",
+              "to": "KMT",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "KMT",
+              "to": "WL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "WL",
+              "to": "ST",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 5,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "4",
+          "berthCode": "L",
+          "berthNo": 25,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "OGL",
+              "quota": "HO",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "OGL",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "BZA",
+              "to": "BRC",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "4",
+          "berthCode": "M",
+          "berthNo": 26,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "OGL",
+              "quota": "HO",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "OGL",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "BZA",
+              "to": "BRC",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "4",
+          "berthCode": "U",
+          "berthNo": 27,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "OGL",
+              "quota": "HO",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "OGL",
+              "to": "KMT",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "KMT",
+              "to": "BRC",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "4",
+          "berthCode": "L",
+          "berthNo": 28,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "ADI",
+              "quota": "HO",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "4",
+          "berthCode": "M",
+          "berthNo": 29,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "ADI",
+              "quota": "HO",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "4",
+          "berthCode": "U",
+          "berthNo": 30,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "ADI",
+              "quota": "HO",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "4",
+          "berthCode": "R",
+          "berthNo": 31,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "NLR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "NLR",
+              "to": "PDPL",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "PDPL",
+              "to": "MCI",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "MCI",
+              "to": "VYA",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 5,
+              "from": "VYA",
+              "to": "ST",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 6,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "4",
+          "berthCode": "P",
+          "berthNo": 32,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "OGL",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "OGL",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "5",
+          "berthCode": "L",
+          "berthNo": 33,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "5",
+          "berthCode": "M",
+          "berthNo": 34,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "5",
+          "berthCode": "U",
+          "berthNo": 35,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "5",
+          "berthCode": "L",
+          "berthNo": 36,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "5",
+          "berthCode": "M",
+          "berthNo": 37,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "5",
+          "berthCode": "U",
+          "berthNo": 38,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "5",
+          "berthCode": "R",
+          "berthNo": 39,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "NLR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "NLR",
+              "to": "ADI",
+              "quota": "RC",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "5",
+          "berthCode": "P",
+          "berthNo": 40,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ST",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "6",
+          "berthCode": "L",
+          "berthNo": 41,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "AN",
+              "quota": "SS",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "AN",
+              "to": "ADI",
+              "quota": "SS",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "6",
+          "berthCode": "M",
+          "berthNo": 42,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ST",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "6",
+          "berthCode": "U",
+          "berthNo": 43,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "6",
+          "berthCode": "L",
+          "berthNo": 44,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "SS",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "6",
+          "berthCode": "M",
+          "berthNo": 45,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "OGL",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "OGL",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "BZA",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "6",
+          "berthCode": "U",
+          "berthNo": 46,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "SPE",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "SPE",
+              "to": "BRC",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "6",
+          "berthCode": "R",
+          "berthNo": 47,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "NLR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "NLR",
+              "to": "ADI",
+              "quota": "RC",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "6",
+          "berthCode": "P",
+          "berthNo": 48,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "SPE",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "SPE",
+              "to": "BRC",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "7",
+          "berthCode": "L",
+          "berthNo": 49,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "NLR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "NLR",
+              "to": "WL",
+              "quota": "SS",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "WL",
+              "to": "CD",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "CD",
+              "to": "NN",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 5,
+              "from": "NN",
+              "to": "AN",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 6,
+              "from": "AN",
+              "to": "BRC",
+              "quota": "SS",
+              "occupancy": true
+            },
+            {
+              "splitNo": 7,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "7",
+          "berthCode": "M",
+          "berthNo": 50,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "BRC",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "7",
+          "berthCode": "U",
+          "berthNo": 51,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "BRC",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "7",
+          "berthCode": "L",
+          "berthNo": 52,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "SS",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "KMT",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 3,
+              "from": "KMT",
+              "to": "MCI",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "MCI",
+              "to": "DMN",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 5,
+              "from": "DMN",
+              "to": "JL",
+              "quota": "GN",
+              "occupancy": true
+            },
+            {
+              "splitNo": 6,
+              "from": "JL",
+              "to": "AN",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 7,
+              "from": "AN",
+              "to": "BRC",
+              "quota": "SS",
+              "occupancy": true
+            },
+            {
+              "splitNo": 8,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "7",
+          "berthCode": "M",
+          "berthNo": 53,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "BRC",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "7",
+          "berthCode": "U",
+          "berthNo": 54,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "NLR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "NLR",
+              "to": "ST",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "7",
+          "berthCode": "R",
+          "berthNo": 55,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "NLR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "NLR",
+              "to": "BRC",
+              "quota": "RC",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "7",
+          "berthCode": "P",
+          "berthNo": 56,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "NLR",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "NLR",
+              "to": "ST",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "8",
+          "berthCode": "L",
+          "berthNo": 57,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ST",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "8",
+          "berthCode": "M",
+          "berthNo": 58,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ST",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "8",
+          "berthCode": "U",
+          "berthNo": 59,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ST",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "8",
+          "berthCode": "L",
+          "berthNo": 60,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ST",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "8",
+          "berthCode": "M",
+          "berthNo": 61,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "PT",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "8",
+          "berthCode": "U",
+          "berthNo": 62,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "PDPL",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "PDPL",
+              "to": "MCI",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 4,
+              "from": "MCI",
+              "to": "ADI",
+              "quota": "PT",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "8",
+          "berthCode": "R",
+          "berthNo": 63,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "RC",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "ADI",
+              "quota": "RC",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "8",
+          "berthCode": "P",
+          "berthNo": 64,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "TQ",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "9",
+          "berthCode": "L",
+          "berthNo": 65,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "WL",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "WL",
+              "to": "ST",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "9",
+          "berthCode": "M",
+          "berthNo": 66,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "AKV",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "AKV",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "9",
+          "berthCode": "U",
+          "berthNo": 67,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "AKV",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "AKV",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "9",
+          "berthCode": "L",
+          "berthNo": 68,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "WL",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "WL",
+              "to": "ST",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 4,
+              "from": "ST",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "9",
+          "berthCode": "M",
+          "berthNo": 69,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "AKV",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "AKV",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "9",
+          "berthCode": "U",
+          "berthNo": 70,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BRC",
+              "quota": "PT",
+              "occupancy": true
+            },
+            {
+              "splitNo": 2,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "9",
+          "berthCode": "R",
+          "berthNo": 71,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "ADI",
+              "quota": "PT",
+              "occupancy": true
+            }
+          ],
+          "enable": true
+        },
+        {
+          "cabinCoupeNameNo": "9",
+          "berthCode": "P",
+          "berthNo": 72,
+          "from": "MAS",
+          "to": "ADI",
+          "bsd": [
+            {
+              "splitNo": 1,
+              "from": "MAS",
+              "to": "BZA",
+              "quota": "GN",
+              "occupancy": false
+            },
+            {
+              "splitNo": 2,
+              "from": "BZA",
+              "to": "BRC",
+              "quota": "TQ",
+              "occupancy": true
+            },
+            {
+              "splitNo": 3,
+              "from": "BRC",
+              "to": "ADI",
+              "quota": "GN",
+              "occupancy": false
+            }
+          ],
+          "enable": true
+        }
+      ],
+      "coachName": "B1"
+    }
+  }
+}
