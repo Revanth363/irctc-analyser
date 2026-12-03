@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/playwright:v1.49.1-noble
+FROM mcr.microsoft.com/playwright:v1.65.2-noble
 
 RUN apt-get update && apt-get install -y xvfb && rm -rf /var/lib/apt/lists/*
 
