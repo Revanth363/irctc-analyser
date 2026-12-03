@@ -16,6 +16,6 @@ app.get('/api/health', (_req, res) => {
 app.use('/api/trains', trainsRoutes);
 app.use('/api/analysis', analysisRoutes);
 
-app.listen(PORT, () => {
-  console.log(`IRCTC Analyser server running on http://localhost:${PORT}`);
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`IRCTC Analyser server running on http://0.0.0.0:${PORT}`);
 });
