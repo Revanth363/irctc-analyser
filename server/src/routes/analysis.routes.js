@@ -9,6 +9,7 @@ import {
 import { computeCoachSummary } from '../services/analytics/occupancy.service.js';
 import { computeRouteOccupancy } from '../services/analytics/routeAnalytics.service.js';
 import { rankVacantIntervals } from '../services/analytics/vacancyRanking.service.js';
+import { buildSeatConnectionPlan } from '../services/analytics/journeyConnector.service.js';
 
 const router = Router();
 
@@ -221,6 +222,16 @@ router.get('/:datasetId/vacancy-ranking', (req, res) => {
     limit: limit ? Number(limit) : 25,
   });
   res.json({ rankings });
+});
+
+router.get('/:datasetId/connect-seats', (req, res) => {
+  const dataset = store.datasets.get(req.params.datasetId);
+  if (!dataset) return res.status(404).json({ error: 'Dataset not found in memory' });
+
+  const { fromStation, toStation } = req.query;
+  const { fromIndex, toIndex } = resolveStretchIndices(dataset, fromStation, toStation);
+  const plan = buildSeatConnectionPlan(dataset, fromIndex, toIndex);
+  res.json(plan);
 });
 
 export default router;

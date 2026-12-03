@@ -11,6 +11,7 @@ import {
   MapPin,
   ChevronLeft,
   ChevronRight,
+  GitBranch,
 } from 'lucide-react';
 import {
   ResponsiveContainer,
@@ -29,6 +30,7 @@ import {
   getBerthLifecycle,
   getRouteOccupancy,
   getVacancyRanking,
+  getSeatConnection,
 } from './services/api';
 
 const CLASSES = ['1A', '2A', '3A', 'SL'];
@@ -80,6 +82,7 @@ export default function App() {
   const [selectedBerth, setSelectedBerth] = useState(null);
   const [routeSegments, setRouteSegments] = useState([]);
   const [rankings, setRankings] = useState([]);
+  const [seatPlan, setSeatPlan] = useState(null);
 
   useEffect(() => {
     getSearchHistory()
@@ -122,10 +125,11 @@ export default function App() {
       setFromStation(defaultFrom);
       setToStation(defaultTo);
 
-      const [coachRes, routeRes, rankRes, histRes] = await Promise.all([
+      const [coachRes, routeRes, rankRes, planRes, histRes] = await Promise.all([
         getCoaches(res.datasetId, defaultFrom, defaultTo),
         getRouteOccupancy(res.datasetId),
         getVacancyRanking(res.datasetId, defaultFrom, defaultTo),
+        getSeatConnection(res.datasetId, defaultFrom, defaultTo),
         getSearchHistory(),
       ]);
 
@@ -134,6 +138,7 @@ export default function App() {
       setSelectedCoach(coachRes.coaches?.[0]?.coachName || '');
       setRouteSegments(routeRes);
       setRankings(rankRes);
+      setSeatPlan(planRes);
       setHistory(histRes);
     } catch (err) {
       setError(
@@ -152,12 +157,14 @@ export default function App() {
     if (!datasetId) return;
 
     try {
-      const [coachRes, rankRes] = await Promise.all([
+      const [coachRes, rankRes, planRes] = await Promise.all([
         getCoaches(datasetId, newFrom, newTo),
         getVacancyRanking(datasetId, newFrom, newTo),
+        getSeatConnection(datasetId, newFrom, newTo),
       ]);
       setCoaches(coachRes.coaches || []);
       setRankings(rankRes);
+      setSeatPlan(planRes);
     } catch {
       // ignore transient errors
     }
@@ -213,6 +220,18 @@ export default function App() {
             onClick={() => setActiveTab('flow')}
           >
             <BarChart3 size={17} /> Route Flow
+          </button>
+          <button
+            className={`nav-item ${activeTab === 'connector' ? 'active' : ''}`}
+            onClick={() => setActiveTab('connector')}
+          >
+            <GitBranch size={17} /> Seat Connector
+          </button>
+          <button
+            className={`nav-item ${activeTab === 'possibilities' ? 'active' : ''}`}
+            onClick={() => setActiveTab('possibilities')}
+          >
+            <LayoutGrid size={17} /> All Possibilities
           </button>
         </nav>
       </aside>
@@ -275,6 +294,18 @@ export default function App() {
             onClick={() => setActiveTab('flow')}
           >
             Route Flow
+          </button>
+          <button
+            className={`class-tab ${activeTab === 'connector' ? 'active' : ''}`}
+            onClick={() => setActiveTab('connector')}
+          >
+            Seat Connector
+          </button>
+          <button
+            className={`class-tab ${activeTab === 'possibilities' ? 'active' : ''}`}
+            onClick={() => setActiveTab('possibilities')}
+          >
+            All Possibilities
           </button>
         </div>
 
@@ -868,6 +899,167 @@ export default function App() {
                       ))}
                     </tbody>
                   </table>
+                </div>
+              </section>
+            )}
+            {activeTab === 'connector' && seatPlan && (
+              <section className="card">
+                <div className="section-header" style={{ flexWrap: 'wrap', gap: 8 }}>
+                  <span className="section-title">
+                    Seat Connector ({seatPlan.from} → {seatPlan.to})
+                  </span>
+                  <span style={{ fontSize: 12, color: '#64748b' }}>
+                    Top {seatPlan.plans?.length || 0} optimized paths · Total: {seatPlan.totalKm} km
+                  </span>
+                </div>
+
+                {(!seatPlan.plans || seatPlan.plans.length === 0) && (
+                  <p style={{ fontSize: 13, color: '#64748b' }}>
+                    No vacant berth connections found for this stretch.
+                  </p>
+                )}
+
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+                  {(seatPlan.plans || []).map((plan) => (
+                    <div
+                      key={plan.rank}
+                      style={{
+                        border: '1px solid #e2e8f0',
+                        borderRadius: 10,
+                        padding: 12,
+                        background: '#f8fafc',
+                      }}
+                    >
+                      <div
+                        style={{
+                          display: 'flex',
+                          flexWrap: 'wrap',
+                          justifyContent: 'space-between',
+                          alignItems: 'center',
+                          gap: 6,
+                          marginBottom: 8,
+                          fontSize: 13,
+                        }}
+                      >
+                        <strong>Option #{plan.rank}</strong>
+                        <span style={{ fontSize: 12, color: '#475569' }}>
+                          Covered: <strong>{plan.coveredKm} km</strong> ({plan.coveragePct}%) ·
+                          Switches: <strong>{plan.switches}</strong> ·
+                          Vestibule walk: <strong>{plan.coachWalk} coaches</strong>
+                          {plan.gapKm > 0 ? ` · Gap: ${plan.gapKm} km` : ''}
+                        </span>
+                      </div>
+
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                        {plan.hops.map((hop, hIdx) => (
+                          <div
+                            key={hIdx}
+                            style={{
+                              border: '1px solid',
+                              borderColor: hop.type === 'vacant' ? '#86efac' : '#fca5a5',
+                              background: hop.type === 'vacant' ? '#f0fdf4' : '#fef2f2',
+                              borderRadius: 8,
+                              padding: '6px 10px',
+                              fontSize: 12,
+                            }}
+                          >
+                            {hop.type === 'vacant' ? (
+                              <>
+                                <div>
+                                  <strong>{hop.coachName}-{hop.berthNo}</strong> ({formatBerthCode(hop.berthCode)})
+                                  {hop.walkCoaches > 0 && (
+                                    <span style={{ color: '#64748b', marginLeft: 4 }}>
+                                      (+{hop.walkCoaches} coach)
+                                    </span>
+                                  )}
+                                </div>
+                                <div style={{ fontSize: 11, color: '#475569' }}>
+                                  {hop.from} → {hop.to} ({hop.distanceKm} km)
+                                </div>
+                              </>
+                            ) : (
+                              <>
+                                <div style={{ color: '#b91c1c', fontWeight: 600 }}>Gap (No seat)</div>
+                                <div style={{ fontSize: 11, color: '#b91c1c' }}>
+                                  {hop.from} → {hop.to} ({hop.distanceKm} km)
+                                </div>
+                              </>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            {activeTab === 'possibilities' && seatPlan && (
+              <section className="card">
+                <div className="section-header" style={{ flexWrap: 'wrap', gap: 8 }}>
+                  <span className="section-title">
+                    All Possibilities ({seatPlan.from} → {seatPlan.to})
+                  </span>
+                  <span style={{ fontSize: 12, color: '#64748b' }}>
+                    Every available berth at each hop
+                  </span>
+                </div>
+                {(!seatPlan.allPossibilities || seatPlan.allPossibilities.length === 0) && (
+                  <p style={{ fontSize: 13, color: '#64748b' }}>
+                    No vacant berth possibilities found for this stretch.
+                  </p>
+                )}
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                  {(seatPlan.allPossibilities || []).map((hop, idx) => (
+                      <div
+                        key={idx}
+                        style={{
+                          border: '1px solid',
+                          borderColor: hop.type === 'vacant' ? '#86efac' : '#fca5a5',
+                          background: hop.type === 'vacant' ? '#f0fdf4' : '#fef2f2',
+                          borderRadius: 10,
+                          padding: 12,
+                        }}
+                      >
+                        <div
+                          style={{
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            alignItems: 'center',
+                            marginBottom: hop.options.length > 0 ? 8 : 0,
+                            fontWeight: 600,
+                            fontSize: 13,
+                          }}
+                        >
+                          <span>
+                            {hop.type === 'vacant' ? `Hop ${idx + 1}: ` : 'Gap (No vacant seat): '}
+                            {hop.fromName} ({hop.from}) → {hop.toName} ({hop.to})
+                          </span>
+                          <span className="mono" style={{ fontSize: 12, color: '#64748b' }}>
+                            {hop.distanceKm} km
+                          </span>
+                        </div>
+                        {hop.options.length > 0 && (
+                          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                            {hop.options.map((opt, oIdx) => (
+                              <span
+                                key={oIdx}
+                                style={{
+                                  background: '#ffffff',
+                                  border: '1px solid #bbf7d0',
+                                  borderRadius: 6,
+                                  padding: '4px 8px',
+                                  fontSize: 12,
+                                }}
+                                title={`Full vacant stretch: ${opt.fullFrom} → ${opt.fullTo}`}
+                              >
+                                <strong>{opt.coachName}-{opt.berthNo}</strong> ({formatBerthCode(opt.berthCode)}) · till {opt.reachesTo}
+                              </span>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                  ))}
                 </div>
               </section>
             )}

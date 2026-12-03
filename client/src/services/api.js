@@ -45,3 +45,10 @@ export async function getVacancyRanking(datasetId, fromStation, toStation) {
   });
   return data.rankings || [];
 }
+
+export async function getSeatConnection(datasetId, fromStation, toStation) {
+  const { data } = await api.get(`/analysis/${datasetId}/connect-seats`, {
+    params: { fromStation, toStation },
+  });
+  return data;
+}
