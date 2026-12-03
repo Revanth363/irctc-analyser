@@ -91,6 +91,10 @@ export async function fetchTrainChartViaBrowser({
     const compRes = await compPromise;
     const trainComp = await compRes.json();
 
+    if (trainComp?.error || !Array.isArray(trainComp?.cdd) || trainComp.cdd.length === 0) {
+      throw new Error(trainComp?.error || 'Chart not prepared yet for this train/date.');
+    }
+
     const remoteStation = trainComp?.remote || schedule.stationFrom;
     const trainSourceStation = trainComp?.from || schedule.stationFrom;
     const latestChartType = trainComp?.chartTwoDate ? 2 : (chartType || 1);

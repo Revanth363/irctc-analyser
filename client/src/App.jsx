@@ -168,8 +168,11 @@ export default function App() {
     try {
       const data = await getBerthLifecycle(datasetId, coachName, berthNo);
       setSelectedBerth(data);
-    } catch {
-      // ignore
+    } catch (err) {
+      setError(
+        err.response?.data?.error ||
+          'Could not load berth lifecycle (try clicking Analyze again if server restarted).'
+      );
     }
   }
 
@@ -493,6 +496,8 @@ export default function App() {
                         <tr>
                           <th>#</th>
                           <th>Station</th>
+                          <th>Dist</th>
+                          <th>Cum.</th>
                           <th>Dep</th>
                           <th>+In</th>
                           <th>-Out</th>
@@ -508,6 +513,8 @@ export default function App() {
                             <td>
                               {seg.fromName} (<span className="mono">{seg.from}</span>)
                             </td>
+                            <td className="mono">{seg.distanceKm} km</td>
+                            <td className="mono">{seg.cumulativeDistanceKm ?? 0} km</td>
                             <td className="mono">{seg.departureTime || '—'}</td>
                             <td className="mono" style={{ color: '#15803d' }}>
                               +{seg.berthsIn ?? 0}

@@ -8,5 +8,6 @@ RUN npm install --omit=dev
 
 COPY . .
 
+ENV DISPLAY=:99
 EXPOSE 5000
-CMD ["xvfb-run", "-a", "node", "src/app.js"]
+CMD ["sh", "-c", "Xvfb :99 -screen 0 1280x800x24 -nolisten tcp & exec node src/app.js"]

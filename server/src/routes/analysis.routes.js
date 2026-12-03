@@ -107,7 +107,11 @@ router.post('/fetch', async (req, res) => {
     res.json({ datasetId, cached: false, overview: buildOverview(dataset) });
   } catch (err) {
     console.error('Fetch analysis error:', err.message);
-    res.status(502).json({ error: 'Failed to fetch chart data from IRCTC', details: err.message });
+    const isChartNotPrepared = /chart not prepared/i.test(err.message);
+    res.status(isChartNotPrepared ? 404 : 502).json({
+      error: isChartNotPrepared ? err.message : 'Failed to fetch chart data from IRCTC',
+      details: err.message,
+    });
   }
 });
 

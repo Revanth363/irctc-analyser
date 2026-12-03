@@ -27,7 +27,8 @@
   font-family: Arial, sans-serif;
 }
 
-html, body {
+html,
+body {
   overflow-x: clip;
   max-width: 100%;
 }
@@ -145,7 +146,8 @@ h2 {
   min-width: 220px;
 }
 
-.input, .select {
+.input,
+.select {
   padding: 9px 12px;
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -156,7 +158,8 @@ h2 {
   outline: none;
 }
 
-.input:focus, .select:focus {
+.input:focus,
+.select:focus {
   border-color: var(--primary);
 }
 
@@ -233,22 +236,26 @@ h2 {
     gap: 4px;
     justify-content: space-between;
   }
+
   .date-input {
     width: 98px;
     max-width: 98px;
     font-size: 11px;
     padding: 5px 4px;
   }
+
   .class-tabs {
     gap: 3px;
     flex: 1;
     justify-content: flex-end;
     min-width: 0;
   }
+
   .class-tab {
     padding: 5px 5px;
     font-size: 11px;
   }
+
   .analyze-btn {
     width: 100%;
     justify-content: center;
@@ -326,17 +333,45 @@ h2 {
   flex-shrink: 0;
 }
 
-.kpi-card.blue { background: #f8fbff; border-color: #dbeafe; }
-.kpi-card.blue .kpi-icon { background: #dbeafe; color: #2563eb; }
+.kpi-card.blue {
+  background: #f8fbff;
+  border-color: #dbeafe;
+}
 
-.kpi-card.green { background: #f4fbf7; border-color: #dcfce7; }
-.kpi-card.green .kpi-icon { background: #dcfce7; color: #16a34a; }
+.kpi-card.blue .kpi-icon {
+  background: #dbeafe;
+  color: #2563eb;
+}
 
-.kpi-card.purple { background: #faf7ff; border-color: #ede9fe; }
-.kpi-card.purple .kpi-icon { background: #ede9fe; color: #7c3aed; }
+.kpi-card.green {
+  background: #f4fbf7;
+  border-color: #dcfce7;
+}
 
-.kpi-card.amber { background: #fffdf5; border-color: #fef3c7; }
-.kpi-card.amber .kpi-icon { background: #fef3c7; color: #d97706; }
+.kpi-card.green .kpi-icon {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.kpi-card.purple {
+  background: #faf7ff;
+  border-color: #ede9fe;
+}
+
+.kpi-card.purple .kpi-icon {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.kpi-card.amber {
+  background: #fffdf5;
+  border-color: #fef3c7;
+}
+
+.kpi-card.amber .kpi-icon {
+  background: #fef3c7;
+  color: #d97706;
+}
 
 .kpi-label {
   font-size: 12px;
@@ -356,7 +391,7 @@ h2 {
   align-items: start;
 }
 
-.dashboard-grid > * {
+.dashboard-grid>* {
   min-width: 0;
   max-width: 100%;
 }
@@ -365,6 +400,7 @@ h2 {
   .dashboard-grid {
     grid-template-columns: 1fr;
   }
+
   .sidebar {
     display: none;
   }
@@ -382,11 +418,13 @@ h2 {
   .desktop-header {
     display: none !important;
   }
+
   .mobile-logo-header {
     display: flex;
     justify-content: center;
     padding: 4px 0;
   }
+
   .mobile-nav {
     display: flex;
     gap: 6px;
@@ -400,64 +438,84 @@ h2 {
 }
 
 @media (max-width: 640px) {
-  html, body {
-  overflow-x: clip;
-  max-width: 100%;
-}
 
-body {
+  html,
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  body {
     font-size: 14px;
   }
+
   .section-title {
     font-size: 15px;
   }
+
   .kpi-value {
     font-size: 20px;
   }
+
   .main-area {
     padding: 10px;
     gap: 12px;
   }
+
   .card {
     padding: 10px;
   }
+
   .table-wrap {
-    overflow-x: auto;
+    max-height: 210px;
+    overflow: auto;
   }
+
   table {
     font-size: 8.5px;
   }
-  th, td {
+
+  th,
+  td {
     padding: 3px 3px;
     white-space: nowrap;
   }
+
   .progress-track {
     width: 36px;
   }
+
   .search-wrap {
     min-width: 100%;
   }
+
   .kpi-grid {
     grid-template-columns: 1fr;
   }
+
   .berth-box {
     width: 32px;
     height: 32px;
     font-size: 10px;
   }
+
   .side-bay {
     width: 32px;
   }
+
   .bay-row {
     grid-template-columns: 1fr 8px auto;
     gap: 4px;
   }
+
   .coach-shell {
     padding: 8px;
   }
+
   .stretch-selector {
     width: 100%;
   }
+
   .stretch-selector .select {
     flex: 1;
     min-width: 0;
@@ -465,6 +523,7 @@ body {
     font-size: 11px;
     padding: 7px 6px;
   }
+
   .select {
     max-width: 100%;
     font-size: 12px;
@@ -485,7 +544,7 @@ body {
 }
 
 .table-wrap {
-  max-height: 210px;
+  max-height: 360px;
   overflow: auto;
 }
 
@@ -495,7 +554,8 @@ table {
   font-size: 13px;
 }
 
-th, td {
+th,
+td {
   padding: 8px 10px;
   text-align: left;
   border-bottom: 1px solid var(--border);
@@ -646,7 +706,8 @@ th {
   border-color: var(--part-border);
 }
 
-.berth-box.disabled, .berth-box.unknown {
+.berth-box.disabled,
+.berth-box.unknown {
   background: var(--dis-bg);
   color: var(--dis-text);
 }
